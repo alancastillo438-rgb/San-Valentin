@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>❤ San Valentín ❤</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style_san_valentin.css">
+</head>
+<body>
+    <!-- Fondo de corazones -->
+    <div class="corazones-fondo"></div>
+    
+    <!-- Contenedor principal -->
+    <div class="contenedor">
+           <!-- Sección principal -->
+        <main class="contenido-principal">
+            <div class="tarjeta-romantica">
+                <div class="flor-decorativa">
+                    <i class="fas fa-heart"></i>
+                    <i class="fas fa-heart"></i>
+                    <i class="fas fa-heart"></i>
+                </div>
+                <p>
+
+                </p>
+                <div class="mensaje">
+                    <p class="saludo">Hola mi vida</p>
+                    <p class="texto-mensaje">
+                        Quiero decirte que el 13 de febrero tu y yo tenemos una cita 💖.
+                    </p>
+                </div>
+                
+        <!-- Cabecera -->
+        <header class="cabecera">
+            <div class="corazon-titulo">
+                <i class="fas fa-heart"></i>
+                <i class="fas fa-heart"></i>
+                <i class="fas fa-heart"></i>
+            </div>
+            <h1>¿Quieres ser mi San Valentín?</h1>
+            <p class="subtitulo">Este 13 de Febrero...</p>
+        </header>            
+                <!-- Botones -->
+                <div class="botones">
+                    <button id="si" class="btn-si">
+                        <i class="fas fa-heart"></i> ¡Sí! 
+                        <i class="fas fa-heart"></i>
+                    </button>
+                    <button id="no" class="btn-no">
+                        <i class="fas fa-heart-broken"></i> No 
+                        <i class="fas fa-heart-broken"></i>
+                    </button>
+                </div>
+                
+                <!-- Mensaje secreto -->
+                <div class="mensaje-secreto" id="mensajeSecreto">
+                    <p>Obvio que lo pasaremos juntos mi amor💕</p>
+                    <p>Y si no quieres te golpeo...</p>
+                   <img src="data:image/jpeg;base64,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" 
+                alt="imagen" 
+                style="width:100%; border-radius:15px; margin-top:15px;">
+
+                    <div class="fuegos-artificiales">
+
+                    </div>
+                </div>
+            </div>
+        </main>
+        
+        <!-- Pie de página -->
+        <footer class="pie">
+
+    </div>
+
+    <!-- Corazones flotantes -->
+    <div class="corazones-flotantes"></div>
+    
+    <!-- Script -->
+    <script src="script.js"></script>
+</body>
+</html>
